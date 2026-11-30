@@ -13,6 +13,16 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(map);
 
 const cities = [
+  {
+    name: "惠州",
+    coords: [23.09517, 114.39420],
+    visited: true,
+    url: "cities/HuiZhou/index.html",
+    cover: "cities/HuiZhou/images/7100.jpg",
+    range: "2026.11.28 - 11.29",
+    count: 11,
+    note: "惠州周末影记"
+  },
   { name: "东京", coords: [35.6895, 139.6917], visited: false },
   { name: "巴黎", coords: [48.8566, 2.3522], visited: false },
   { name: "纽约", coords: [40.7128, -74.0060], visited: false },
