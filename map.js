@@ -21,6 +21,7 @@ const cities = [
     cover: "cities/HuiZhou/images/7100.jpg",
     range: "2026.11.28 - 11.29",
     count: 11,
+    mediaLabel: "photos · 1 video",
     note: "惠州周末影记"
   },
   { name: "东京", coords: [35.6895, 139.6917], visited: false },
